@@ -1,21 +1,21 @@
 
 
-# 💫 About Me:
+#  About Me:
 
 Hey, I'm Pavan Kumar
 
-🔭 Full-Stack Developer | CEO at Brandex | Technology & Education <br>
-🤝 I'm a developer and entrepreneur passionate about building practical technology solutions that solve real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education. <br>
+Full-Stack Developer | Co-Founder at Brandex | Technology & Education <br>
+I'm a developer and entrepreneur passionate about building practical technology solutions that solve real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education. <br>
 
 I enjoy turning ideas into working products, experimenting with emerging technologies, and building initiatives that connect technology with real-world needs.<br> 
 
-🚀 Building: Software products, web applications, and automation solutions at Brandex.<br>
-<br> 🎓 Education: Driving technology literacy and hands-on learning initiatives through Geniusphere.<br>
-<br> 💻 Development: Building full-stack applications, APIs, and database-driven systems.<br>
-<br> 🤖 AI: Exploring LLM integrations and AI-powered applications.<br>
-<br> 🔐 Interests: Application security, software architecture, open-source development, and emerging technologies.<br>
-<br> 🌱 Currently learning: Designing secure, scalable systems and building better products.<br>
-<br> 💬 Ask me about: Full-stack development, startups, AI applications, product building, and technology education.
+Building: Software products, web applications, and automation solutions at Brandex.<br>
+<br> Education: Driving technology literacy and hands-on learning initiatives through Geniusphere.<br>
+<br> Development: Building full-stack applications, APIs, and database-driven systems.<br>
+<br> AI: Exploring LLM integrations and AI-powered applications.<br>
+<br> Interests: Application security, software architecture, open-source development, and emerging technologies.<br>
+<br> Currently learning: Designing secure, scalable systems and building better products.<br>
+<br> Ask me about: Full-stack development, startups, AI applications, product building, and technology education.
 
 
 ## 🌐 Socials:
