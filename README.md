@@ -6,7 +6,6 @@
 I'm a developer and entrepreneur passionate about building practical technology that solves real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education.
 
 I enjoy turning ideas into working products, exploring emerging technologies, and building solutions that connect technology with real-world needs.
-
 ### What I Do
 
 - **Building:** Software products, web applications, and automation solutions at [Brandex](https://brandex.co.in).
