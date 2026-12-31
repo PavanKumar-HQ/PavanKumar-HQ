@@ -14,7 +14,7 @@ I enjoy turning ideas into working products, exploring emerging technologies, an
 - **Development:** Building full-stack applications, APIs, and database-driven systems.
 - **AI:** Exploring LLM integrations and AI-powered applications.
 
-### Interests
+### Interests 
 
 Application security, software architecture, open-source development, and emerging technologies. 
 
