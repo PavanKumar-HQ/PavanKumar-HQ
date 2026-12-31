@@ -4,6 +4,11 @@
 ██╔═══╝ ██╔══██║╚██╗ ██╔╝██╔══██║██║╚██╗██║    ██╔═██╗ ██║   ██║██║╚██╔╝██║██╔══██║██╔══██╗
 ██║     ██║  ██║ ╚████╔╝ ██║  ██║██║ ╚████║    ██║  ██╗╚██████╔╝██║ ╚═╝ ██║██║  ██║██║  ██║
 ╚═╝     ╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&height=60&lines=Pavan%20Kumar" alt="Pavan Kumar" />
+</p>
+
 # Hey, I'm Pavan Kumar 👋
 
 **Full-Stack Developer | Co-Founder at Brandex | Technology & Education**
