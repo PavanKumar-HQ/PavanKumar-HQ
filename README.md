@@ -21,7 +21,7 @@ Application security, software architecture, open-source development, and emergi
 ### Currently Learning
 
 Designing secure, scalable systems and building better products. 
-
+   
 ### Ask Me About
 
 Full-stack development, startups, AI applications, product building, and technology education.
