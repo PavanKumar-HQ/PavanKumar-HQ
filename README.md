@@ -16,7 +16,7 @@ I enjoy turning ideas into working products, exploring emerging technologies, an
 
 ### Interests
 
-Application security, software architecture, open-source development, and emerging technologies.
+Application security, software architecture, open-source development, and emerging technologies. 
 
 ### Currently Learning
 
