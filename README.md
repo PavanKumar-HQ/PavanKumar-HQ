@@ -1,7 +1,7 @@
 
 # Hey, I'm Pavan Kumar 👋
 
-**Full-Stack Developer | Co-Founder at Brandex | Technology & Education**
+**Full-Stack Developer | Co-Founder at Brandex | Technology & Education*
 
 I'm a developer and entrepreneur passionate about building practical technology that solves real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education.
 
