@@ -1,3 +1,17 @@
+<pre>
+██████╗  █████╗ ██╗   ██╗ █████╗ ███╗   ██╗
+██╔══██╗██╔══██╗██║   ██║██╔══██╗████╗  ██║
+██████╔╝███████║██║   ██║███████║██╔██╗ ██║
+██╔═══╝ ██╔══██║╚██╗ ██╔╝██╔══██║██║╚██╗██║
+██║     ██║  ██║ ╚████╔╝ ██║  ██║██║ ╚████║
+╚═╝     ╚═╝  ╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝
+</pre>
+
+<p align="center">
+  Full-Stack Developer · Builder · Entrepreneur
+</p>
+
+---
 # Hey, I'm Pavan Kumar 👋
 
 **Full-Stack Developer | Co-Founder at Brandex | Technology & Education**
