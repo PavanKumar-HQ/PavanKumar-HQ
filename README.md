@@ -1,20 +1,29 @@
+# Hey, I'm Pavan Kumar 👋
 
-#  About Me:
+**Full-Stack Developer | Co-Founder at Brandex | Technology & Education**
 
-Hey, I'm Pavan Kumar
+I'm a developer and entrepreneur passionate about building practical technology that solves real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education.
 
-Full-Stack Developer | Co-Founder at Brandex | Technology & Education <br>
-I'm a developer and entrepreneur passionate about building practical technology solutions that solve real-world problems. My work spans full-stack development, AI integration, automation, and technology-driven education. <br>
+I enjoy turning ideas into working products, exploring emerging technologies, and building solutions that connect technology with real-world needs.
 
-I enjoy turning ideas into working products, experimenting with emerging technologies, and building initiatives that connect technology with real-world needs.<br> 
+### What I Do
 
-Building: Software products, web applications, and automation solutions at Brandex.<br>
-<br> Education: Driving technology literacy and hands-on learning initiatives through Geniusphere.<br>
-<br> Development: Building full-stack applications, APIs, and database-driven systems.<br>
-<br> AI: Exploring LLM integrations and AI-powered applications.<br>
-<br> Interests: Application security, software architecture, open-source development, and emerging technologies.<br>
-<br> Currently learning: Designing secure, scalable systems and building better products.<br>
-<br> Ask me about: Full-stack development, startups, AI applications, product building, and technology education.
+- **Building:** Software products, web applications, and automation solutions at [Brandex](https://brandex.co.in).
+- **Education:** Driving technology literacy and hands-on learning through [Geniusphere](https://geniusphere.tech).
+- **Development:** Building full-stack applications, APIs, and database-driven systems.
+- **AI:** Exploring LLM integrations and AI-powered applications.
+
+### Interests
+
+Application security, software architecture, open-source development, and emerging technologies.
+
+### Currently Learning
+
+Designing secure, scalable systems and building better products.
+
+### Ask Me About
+
+Full-stack development, startups, AI applications, product building, and technology education.
 
 
 ## 🌐 Socials:
